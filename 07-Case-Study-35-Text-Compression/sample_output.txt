@@ -1,0 +1,6 @@
+TEXT COMPRESSION USING CHARACTER RUNS
+Text: Encoded text: a4b3c2
+Original length: 9
+Encoded length: 6
+Compression is beneficial.
+Characters saved: 3

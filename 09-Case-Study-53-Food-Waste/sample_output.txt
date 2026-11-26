@@ -1,0 +1,12 @@
+FOOD WASTE MONITORING
+Number of days: Day 1
+Meals prepared: Meals served: Day 2
+Meals prepared: Meals served: Day 3
+Meals prepared: Meals served: Day: 1 Leftover: 10 Waste percentage: 10.0
+Day: 2 Leftover: 20 Waste percentage: 25.0
+Excessive waste: Day 2
+Day: 3 Leftover: 0 Waste percentage: 0.0
+Total prepared: 180
+Total leftover: 30
+Overall waste percentage: 16.666666666666668
+Days above 10%: 1

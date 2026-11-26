@@ -1,0 +1,11 @@
+TUPLE-BASED PRODUCT CATALOGUE AUDIT
+Number of product records: Product record 1
+Product ID: Unit price (whole rupees): Quantity: Product record 2
+Product ID: Unit price (whole rupees): Quantity: Audit record 1
+Product: P1 Inventory value: 1000
+Audit record 2
+Product: P2 Inventory value: 150
+Replenishment required: P2
+Valid records: 2
+Invalid records: 0
+Total inventory value: 1150

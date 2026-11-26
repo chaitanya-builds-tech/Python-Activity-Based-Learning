@@ -1,0 +1,7 @@
+EXAMINATION ANSWER EVALUATION
+Answer key (A-D, 1-50 questions): Number of students: Student name: Answers (A-D, - for unanswered): Student: Jaswanth
+Correct: 3
+Incorrect: 0
+Unanswered: 1
+Score: 12
+Maximum score: 16

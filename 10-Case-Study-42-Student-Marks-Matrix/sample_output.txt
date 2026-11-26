@@ -1,0 +1,14 @@
+STUDENT MARKS MATRIX ANALYSIS
+Number of students: Number of subjects: Student 1 Subject 1
+Marks (out of 100): Student 1 Subject 2
+Marks (out of 100): Student 1 Subject 3
+Marks (out of 100): Student 2 Subject 1
+Marks (out of 100): Student 2 Subject 2
+Marks (out of 100): Student 2 Subject 3
+Marks (out of 100): Student: 1 Total: 180 Average: 60.0 Highest: 80 Lowest: 30
+Student: 2 Total: 190 Average: 63.333333333333336 Highest: 90 Lowest: 40
+Top performer: Student 2 Total: 190
+Subject: 1 Total: 170 Average: 85.0 Highest: 90 Lowest: 80
+Subject: 2 Total: 70 Average: 35.0 Highest: 40 Lowest: 30
+Low-average subject: 2
+Subject: 3 Total: 130 Average: 65.0 Highest: 70 Lowest: 60

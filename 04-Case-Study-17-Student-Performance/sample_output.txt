@@ -1,0 +1,14 @@
+STUDENT PERFORMANCE TREND
+Number of students: Student name: Subject: Python
+Previous marks: Current marks: Subject: Mathematics
+Previous marks: Current marks: Subject: English
+Previous marks: Current marks: Student: Jaswanth
+Python Improvement: 5
+Weak subject: Python
+Consistently weak subject: Python
+Mathematics Improvement: 5
+English Improvement: 5
+Previous average: 50.0
+Current average: 55.0
+Average change: 5.0
+Classification: Improving

@@ -1,0 +1,10 @@
+REPEATED TRANSACTION DETECTION
+Number of transactions: Record 1
+Transaction ID: Amount (rupees): Record 2
+Transaction ID: Amount (rupees): Record 3
+Transaction ID: Amount (rupees): Record 4
+Transaction ID: Amount (rupees): Suspicious transaction records:
+Record: 2 ID: T2 Amount: 60000 Reasons: Amount exceeds 50000.
+Record: 3 ID: T1 Amount: 100 Reasons: Repeated ID.
+Record: 4 ID: T2 Amount: 70000 Reasons: Repeated ID. Amount exceeds 50000.
+Suspicious count: 3

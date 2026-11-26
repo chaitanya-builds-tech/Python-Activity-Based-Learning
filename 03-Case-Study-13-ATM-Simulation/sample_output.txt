@@ -1,0 +1,10 @@
+ATM TRANSACTION SEQUENCE
+Initial balance (rupees): Number of transactions: Transaction 1
+Type (D deposit / W withdraw): Amount (whole rupees): Deposit accepted. Balance: 6000
+Transaction 2
+Type (D deposit / W withdraw): Amount (whole rupees): Withdrawal accepted. Balance: 4000
+Final balance: 4000
+Total deposited: 1000
+Total withdrawn: 2000
+Accepted transactions: 2
+Rejected transactions: 0
